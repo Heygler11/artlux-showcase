@@ -45,10 +45,14 @@ ARTLUX
 
 ## Screenshots
 
-_Add screenshots to `assets/` and they will show here._
+### Mobile app
 
-![Dashboard](assets/dashboard.png)
-![Mobile app](assets/mobile.png)
+![Home — today's workout and first steps](assets/mobile-home.jpg)
+![Dashboard — weekly activity, hydration and progress](assets/mobile-dashboard.jpg)
+![Evolution — progress report](assets/mobile-evolution.jpg)
+![Nutrition — food diary and goals](assets/mobile-nutrition.jpg)
+
+_Web dashboard screenshots coming soon._
 
 ## Demo video
 
