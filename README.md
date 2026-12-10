@@ -14,6 +14,10 @@
 
 ## Tech stack
 
+
+ 
+
+
 **Web**
 
 - React 19, TypeScript, Vite, Tailwind CSS
@@ -56,7 +60,7 @@ _Web dashboard screenshots coming soon._
 
 ## Demo video
 
-<video src="assets/demo.mp4" controls width="360"></video>
+https://github.com/user-attachments/assets/990e7bf3-81c9-44ee-86d9-1c96cca897d9
 
 _Real walkthrough of the mobile app (about 1 minute): home, workout flow with timer and adapted exercises, food logging with nutrition data, progress report and ARTLUX Connect._
 
