@@ -56,7 +56,9 @@ _Web dashboard screenshots coming soon._
 
 ## Demo video
 
-_1-minute walkthrough — link coming soon._
+<video src="assets/demo.mp4" controls width="360"></video>
+
+_Real walkthrough of the mobile app (about 1 minute): home, workout flow with timer and adapted exercises, food logging with nutrition data, progress report and ARTLUX Connect._
 
 ## About this repository
 
